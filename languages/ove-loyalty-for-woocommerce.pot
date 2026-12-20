@@ -1,0 +1,154 @@
+msgid ""
+msgstr "Project-Id-Version: OVE Loyalty for WooCommerce 0.2.1\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "OVE Loyalty for WooCommerce"
+msgstr ""
+
+msgid "Connect your WooCommerce store to OVE."
+msgstr ""
+
+msgid "OVE Loyalty Program"
+msgstr ""
+
+msgid "You do not have permission to manage the OVE connection."
+msgstr ""
+
+msgid "Connected to OVE"
+msgstr ""
+
+msgid "This store is connected. Paste the key again and save to display it here."
+msgstr ""
+
+msgid "Disconnect store"
+msgstr ""
+
+msgid "Copy the connection key from OVE settings, paste it here, and select Save. Saving sends this store’s details to OVE to verify the connection."
+msgstr ""
+
+msgid "Connection key"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Your store is now connected to OVE."
+msgstr ""
+
+msgid "Your store has been disconnected from OVE."
+msgstr ""
+
+msgid "The connection key is invalid. Check the key and try again."
+msgstr ""
+
+msgid "OVE rejected the store credential. Reconnect the store to use OVE again."
+msgstr ""
+
+msgid "WordPress could not reach OVE. Check the server connection and try again."
+msgstr ""
+
+msgid "Too many attempts. Wait a minute and try again."
+msgstr ""
+
+msgid "A connection change is already in progress. Try again shortly."
+msgstr ""
+
+msgid "WordPress could not save the connection state. Try again."
+msgstr ""
+
+msgid "The OVE URL is invalid. Use an HTTPS URL or the local development URL."
+msgstr ""
+
+msgid "OVE could not complete the operation. Try again."
+msgstr ""
+
+msgid "Default country calling code"
+msgstr ""
+
+msgid "Use the WooCommerce store country"
+msgstr ""
+
+msgid "Used for local phone numbers when the order has no billing country."
+msgstr ""
+
+msgid "Save calling code"
+msgstr ""
+
+msgid "The default calling code was saved."
+msgstr ""
+
+msgid "Select a supported calling code."
+msgstr ""
+
+msgid "OVE could not record loyalty for this order (%s)."
+msgstr ""
+
+msgid "Add loyalty card"
+msgstr ""
+
+msgid "We are recording the loyalty reward for this order."
+msgstr ""
+
+msgid "The loyalty reward could not be displayed for this order."
+msgstr ""
+
+#, php-format
+msgid "You earned %s stamp from this order."
+msgid_plural "You earned %s stamps from this order."
+msgstr[0] ""
+msgstr[1] ""
+
+#, php-format
+msgid "You earned %s point from this order."
+msgid_plural "You earned %s points from this order."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: WooCommerce refund ID, 2: a failure code.
+#: includes/refunds.php
+#, php-format
+msgid "OVE could not sync loyalty refund #%1$s (%2$s)."
+msgstr ""
+
+#: includes/account-wallet.php
+msgid "Your loyalty card"
+msgstr ""
+
+#: includes/account-wallet.php
+msgid "Save your card to Apple Wallet or Google Wallet."
+msgstr ""
+
+#: includes/account-wallet.php
+msgid "The loyalty card could not be opened. Please try again."
+msgstr ""
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "OVE loyalty card"
+msgstr ""
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "Sent after a paid order earns loyalty with OVE."
+msgstr ""
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "Your loyalty card for order #{order_number}"
+msgstr ""
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "Your loyalty card is ready"
+msgstr ""
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "This loyalty card link is no longer available."
+msgstr ""
+
+#: includes/thank-you.php
+msgid "Keep your loyalty card"
+msgstr ""
+
+#: includes/thank-you.php
+msgid "Enjoy discounts and rewards"
+msgstr ""
+
+#: includes/settings.php
+msgid "Settings"
+msgstr ""

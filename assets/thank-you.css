@@ -1,0 +1,115 @@
+.ove-wc-reward {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+	margin-block: 1.75rem;
+	padding: clamp(1.125rem, 4vw, 2rem);
+	border: 1px solid #725cc3;
+	border-radius: 1.25rem;
+	background:
+		radial-gradient(ellipse at top right, #5d3cb0, transparent 70%),
+		linear-gradient(125deg, #25164d, #3d237d);
+	box-shadow: 0 12px 28px rgba(49, 28, 94, 0.18);
+	color: #fff;
+}
+
+.ove-wc-reward__body {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	min-inline-size: 0;
+}
+
+.ove-wc-reward__icon {
+	display: grid;
+	flex: 0 0 3.25rem;
+	place-items: center;
+	inline-size: 3.25rem;
+	block-size: 3.25rem;
+	border: 1px solid rgba(255, 255, 255, 0.4);
+	border-radius: 0.9rem;
+	background: rgba(255, 255, 255, 0.15);
+}
+
+.ove-wc-reward__icon::before {
+	content: "";
+	inline-size: 1.5rem;
+	block-size: 1rem;
+	border: 2px solid currentColor;
+	border-radius: 0.25rem;
+	background: linear-gradient(currentColor, currentColor) center 33% / 100% 2px no-repeat;
+}
+
+.ove-wc-reward #ove-wc-reward-title {
+	margin: 0 0 0.3rem;
+	color: #e7dcff;
+	font-size: 0.95rem;
+	font-weight: 600;
+	line-height: 1.45;
+}
+
+.ove-wc-reward .ove-wc-reward__message {
+	margin: 0;
+	color: #fff;
+	font-size: clamp(1.1rem, 2.4vw, 1.45rem);
+	font-weight: 700;
+	line-height: 1.45;
+}
+
+.ove-wc-reward .ove-wc-reward__benefits {
+	margin: 0.35rem 0 0;
+	color: #e7dcff;
+	font-size: 0.95rem;
+	line-height: 1.45;
+}
+
+.ove-wc-reward a.ove-wc-reward__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.75rem;
+	box-sizing: border-box;
+	min-block-size: 48px;
+	padding: 0.7rem 1.1rem;
+	border-radius: 0.75rem;
+	background: #fff;
+	color: #391f78;
+	font-weight: 700;
+	text-align: center;
+	text-decoration: none;
+}
+
+.ove-wc-reward a.ove-wc-reward__button[hidden] {
+	display: none;
+}
+
+.ove-wc-reward__button::after {
+	content: "";
+	inline-size: 0.45rem;
+	block-size: 0.45rem;
+	border-block-start: 2px solid currentColor;
+	border-inline-end: 2px solid currentColor;
+	transform: rotate(45deg);
+}
+
+.ove-wc-reward__button:dir(rtl)::after {
+	transform: rotate(-45deg);
+}
+
+.ove-wc-reward a.ove-wc-reward__button:hover {
+	background: #eee7ff;
+	color: #301966;
+}
+
+.ove-wc-reward a.ove-wc-reward__button:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 4px;
+}
+
+@media (max-width: 560px) {
+	.ove-wc-reward a.ove-wc-reward__button {
+		inline-size: 100%;
+	}
+}

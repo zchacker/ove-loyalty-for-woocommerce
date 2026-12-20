@@ -1,0 +1,85 @@
+.woocommerce .ove-wc-wallet-card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.25rem;
+	margin-block: 1.5rem;
+	padding: clamp(1rem, 4vw, 1.75rem);
+	border: 1px solid #dcd8f3;
+	border-radius: 1.25rem;
+	background: linear-gradient(135deg, #f1edff, #fbfaff);
+	color: #201748;
+}
+
+.woocommerce .ove-wc-wallet-card__body {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.woocommerce .ove-wc-wallet-card__icon {
+	display: grid;
+	flex: 0 0 3rem;
+	place-items: center;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 0.875rem;
+	background: #e4dcff;
+	color: #4827a6;
+}
+
+.woocommerce .ove-wc-wallet-card__icon::before {
+	content: "";
+	width: 1.4rem;
+	height: 0.95rem;
+	border: 2px solid currentColor;
+	border-radius: 0.25rem;
+	background: linear-gradient(currentColor, currentColor) 50% 35% / 100% 2px no-repeat;
+}
+
+.woocommerce .ove-wc-wallet-card h2 {
+	margin: 0 0 0.25rem;
+	color: inherit;
+	font-size: 1.2rem;
+	line-height: 1.35;
+}
+
+.woocommerce .ove-wc-wallet-card p,
+.woocommerce .ove-wc-wallet-card form {
+	margin: 0;
+}
+
+.woocommerce .ove-wc-wallet-card p {
+	color: #4b4371;
+	font-size: 0.9375rem;
+}
+
+.woocommerce .ove-wc-wallet-card__button {
+	min-height: 44px;
+	padding: 0.65rem 1.15rem;
+	border: 1px solid transparent;
+	border-radius: 0.75rem;
+	background: #4827a6;
+	color: #fff;
+	font: inherit;
+	font-weight: 650;
+	cursor: pointer;
+}
+
+.woocommerce .ove-wc-wallet-card__button:hover {
+	background: #352078;
+	color: #fff;
+}
+
+.woocommerce .ove-wc-wallet-card__button:focus-visible {
+	outline: 2px solid #4827a6;
+	outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+	.woocommerce .ove-wc-wallet-card form,
+	.woocommerce .ove-wc-wallet-card__button {
+		width: 100%;
+	}
+}

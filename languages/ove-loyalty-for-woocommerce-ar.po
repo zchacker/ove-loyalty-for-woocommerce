@@ -1,0 +1,162 @@
+msgid ""
+msgstr "Project-Id-Version: OVE Loyalty for WooCommerce 0.2.1\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: ar\nPlural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "OVE Loyalty for WooCommerce"
+msgstr "برنامج ولاء OVE لـ WooCommerce"
+
+msgid "Connect your WooCommerce store to OVE."
+msgstr "اربط متجر WooCommerce بحساب OVE."
+
+msgid "OVE Loyalty Program"
+msgstr "برنامج ولاء OVE"
+
+msgid "You do not have permission to manage the OVE connection."
+msgstr "ليس لديك صلاحية لإدارة الربط مع OVE."
+
+msgid "Connected to OVE"
+msgstr "متصل بمنصة OVE"
+
+msgid "This store is connected. Paste the key again and save to display it here."
+msgstr "هذا المتجر مرتبط. ألصق المفتاح مرة أخرى واضغط حفظ ليظهر هنا."
+
+msgid "Disconnect store"
+msgstr "فصل المتجر"
+
+msgid "Copy the connection key from OVE settings, paste it here, and select Save. Saving sends this store’s details to OVE to verify the connection."
+msgstr "انسخ مفتاح الربط من إعدادات OVE، ثم ألصقه هنا واضغط حفظ. عند الحفظ، تُرسل بيانات تعريف المتجر إلى OVE للتحقق من الربط."
+
+msgid "Connection key"
+msgstr "مفتاح الربط"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Your store is now connected to OVE."
+msgstr "تم ربط متجرك بمنصة OVE بنجاح."
+
+msgid "Your store has been disconnected from OVE."
+msgstr "تم فصل متجرك عن منصة OVE."
+
+msgid "The connection key is invalid. Check the key and try again."
+msgstr "مفتاح الربط غير صالح. تأكد منه وحاول مرة أخرى."
+
+msgid "OVE rejected the store credential. Reconnect the store to use OVE again."
+msgstr "رفضت OVE اعتماد المتجر. أعد الربط لاستخدام OVE مجددًا."
+
+msgid "WordPress could not reach OVE. Check the server connection and try again."
+msgstr "تعذّر الوصول إلى OVE من خادم WordPress. تحقق من اتصال الخادم وحاول مجددًا."
+
+msgid "Too many attempts. Wait a minute and try again."
+msgstr "هناك محاولات كثيرة. انتظر دقيقة ثم حاول مجددًا."
+
+msgid "A connection change is already in progress. Try again shortly."
+msgstr "هناك عملية ربط أو فصل قيد التنفيذ. حاول مجددًا بعد قليل."
+
+msgid "WordPress could not save the connection state. Try again."
+msgstr "تعذّر حفظ حالة الربط داخل WordPress. حاول مجددًا."
+
+msgid "The OVE URL is invalid. Use an HTTPS URL or the local development URL."
+msgstr "عنوان OVE غير صالح. استخدم عنوان HTTPS أو عنوان التطوير المحلي."
+
+msgid "OVE could not complete the operation. Try again."
+msgstr "تعذّر إكمال العملية مع OVE. حاول مرة أخرى."
+
+msgid "Default country calling code"
+msgstr "مفتاح الدولة الافتراضي"
+
+msgid "Use the WooCommerce store country"
+msgstr "استخدام دولة متجر WooCommerce"
+
+msgid "Used for local phone numbers when the order has no billing country."
+msgstr "يُستخدم للأرقام المحلية عند عدم توفر دولة الفوترة في الطلب."
+
+msgid "Save calling code"
+msgstr "حفظ مفتاح الدولة"
+
+msgid "The default calling code was saved."
+msgstr "تم حفظ مفتاح الدولة الافتراضي."
+
+msgid "Select a supported calling code."
+msgstr "اختر مفتاح دولة مدعومًا."
+
+msgid "OVE could not record loyalty for this order (%s)."
+msgstr "تعذّر تسجيل مكافأة الولاء لهذا الطلب في OVE (%s)."
+
+msgid "Add loyalty card"
+msgstr "أضف بطاقة الولاء"
+
+msgid "We are recording the loyalty reward for this order."
+msgstr "جارٍ تسجيل مكافأة هذا الطلب."
+
+msgid "The loyalty reward could not be displayed for this order."
+msgstr "تعذّر عرض مكافأة الولاء لهذا الطلب."
+
+#, php-format
+msgid "You earned %s stamp from this order."
+msgid_plural "You earned %s stamps from this order."
+msgstr[0] "الأختام المكتسبة من هذا الطلب: %s"
+msgstr[1] "الأختام المكتسبة من هذا الطلب: %s"
+msgstr[2] "الأختام المكتسبة من هذا الطلب: %s"
+msgstr[3] "الأختام المكتسبة من هذا الطلب: %s"
+msgstr[4] "الأختام المكتسبة من هذا الطلب: %s"
+msgstr[5] "الأختام المكتسبة من هذا الطلب: %s"
+
+#, php-format
+msgid "You earned %s point from this order."
+msgid_plural "You earned %s points from this order."
+msgstr[0] "النقاط المكتسبة من هذا الطلب: %s"
+msgstr[1] "النقاط المكتسبة من هذا الطلب: %s"
+msgstr[2] "النقاط المكتسبة من هذا الطلب: %s"
+msgstr[3] "النقاط المكتسبة من هذا الطلب: %s"
+msgstr[4] "النقاط المكتسبة من هذا الطلب: %s"
+msgstr[5] "النقاط المكتسبة من هذا الطلب: %s"
+
+#. translators: 1: WooCommerce refund ID, 2: a failure code.
+#: includes/refunds.php
+#, php-format
+msgid "OVE could not sync loyalty refund #%1$s (%2$s)."
+msgstr "تعذّرت مزامنة أثر الاسترداد رقم %1$s على رصيد الولاء في OVE (%2$s)."
+
+#: includes/account-wallet.php
+msgid "Your loyalty card"
+msgstr "بطاقة الولاء الخاصة بك"
+
+#: includes/account-wallet.php
+msgid "Save your card to Apple Wallet or Google Wallet."
+msgstr "احفظ بطاقتك في Apple Wallet أو Google Wallet."
+
+#: includes/account-wallet.php
+msgid "The loyalty card could not be opened. Please try again."
+msgstr "تعذّر فتح بطاقة الولاء. حاول مرة أخرى."
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "OVE loyalty card"
+msgstr "بطاقة الولاء OVE"
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "Sent after a paid order earns loyalty with OVE."
+msgstr "تُرسل بعد تسجيل طلب مدفوع في برنامج الولاء لدى OVE."
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "Your loyalty card for order #{order_number}"
+msgstr "بطاقة الولاء لطلبك رقم {order_number}"
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "Your loyalty card is ready"
+msgstr "بطاقة الولاء جاهزة"
+
+#: includes/class-wallet-email.php includes/wallet-email.php
+msgid "This loyalty card link is no longer available."
+msgstr "رابط بطاقة الولاء غير متاح."
+
+#: includes/thank-you.php
+msgid "Keep your loyalty card"
+msgstr "احتفظ ببطاقة الولاء"
+
+#: includes/thank-you.php
+msgid "Enjoy discounts and rewards"
+msgstr "استفد من خصومات ومكافآت"
+
+#: includes/settings.php
+msgid "Settings"
+msgstr "الإعدادات"
